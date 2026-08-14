@@ -1,0 +1,5 @@
+Metric,Control_rate,Test_rate,Diff_pp,CI_low_pp,CI_high_pp,z,p_value,Cohens_h,Significant_bonferroni
+Purchase Rate (Purchase/Impressions),0.004772,0.006988,0.2217,0.2085,0.2349,34.068,2.1756434233395303e-254,0.0291,True
+CTR (Clicks/Impressions),0.048565,0.080879,3.2314,3.1888,3.274,155.011,0.0,0.1323,True
+Cart Rate (Cart/Clicks),0.244326,0.146135,-9.8191,-10.0854,-9.5528,-72.58,0.0,-0.2495,True
+"Cost per Purchase (daily mean-of-ratios, Welch)",5.0011,5.8996,0.8985,-0.3828,2.1798,1.406,0.16546480174782363,0.363,False

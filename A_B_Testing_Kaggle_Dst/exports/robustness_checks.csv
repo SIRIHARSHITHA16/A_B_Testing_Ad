@@ -1,0 +1,16 @@
+Check,Value,Read
+Days Control lower CPP,15/30,coin flip - cost finding is NOT robust
+Days Control higher cart rate,23/30,robust
+Days Control lower CPM,27/30,highly robust
+Paired Wilcoxon daily CPP,p=0.4645,no evidence day-by-day
+Paired Wilcoxon daily cart rate,p=2.83e-04,strong evidence
+Bootstrap pooled CPP diff 95% CI,"[-0.377, +1.559]",spans zero - inconclusive
+P(Test more expensive) bootstrap,87.6%,"directional, not conclusive"
+Control CPP low->high spend tercile,$3.72 -> $5.05 (+36%),auction saturation confirmed
+Spearman spend vs CPP (Control),"rho=+0.388, p=0.034",significant positive
+CPP gap unmatched,+12.3%,headline claim
+CPP gap matched daily spend,+2.2%,gap mostly a spend-level artifact
+Cart rate gap matched spend,25.29% vs 14.91%,SURVIVES matching
+CPM gap matched spend,$21.82 vs $35.07,SURVIVES matching
+Day-of-week CPP swing (Control),$3.17-$5.73 ($2.56),exceeds the $0.54 campaign gap
+Time trends (any metric),none significant,no novelty decay or fatigue

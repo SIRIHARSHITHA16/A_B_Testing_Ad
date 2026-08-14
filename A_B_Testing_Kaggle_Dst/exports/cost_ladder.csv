@@ -1,0 +1,7 @@
+Metric,Denominator,Control,Test,Test_penalty_pct
+CPM,Impressions,20.8875,34.3645,64.5
+Cost per 1k reach,Reach,25.7576,47.9153,86.0
+Cost per click,Website Clicks,0.4301,0.4249,-1.2
+Cost per search,Searches,1.0302,1.0596,2.8
+Cost per add-to-cart,Add to Cart,1.7603,2.9075,65.2
+Cost per purchase,Purchase,4.3775,4.9173,12.3
